@@ -3,7 +3,6 @@
 🚀 Senior Software Engineer | Integration & Backend Specialist  
 🏦 Enterprise & Banking Systems | APIs | Microservices | Middleware  
 
-📍 Open to opportunities in **Dubai / UAE / International (Remote or On-site)**
 
 ---
 
